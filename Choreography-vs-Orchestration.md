@@ -39,4 +39,4 @@ Spring Modulith 또는 별도 Orchestrator 서비스(예: `order-saga-service`)�
 
 Orchestration은 Kafka 없이 HTTP/gRPC 직접 호출로 구현할 수도 있지만, 이 프로젝트처럼 이미 Kafka 인프라가 갖춰진 경우 Kafka를 유지하면서 통신 방식만 변경할 수 있습니다. 이 경우 Orchestrator가 다음 단계를 명시적으로 지시하는 **Command**를 Kafka로 발행하고, 각 서비스는 처리 결과를 **Event**로 응답합니다. Choreography의 자율적 이벤트 반응과 달리, 전체 흐름의 제어권이 Orchestrator에 집중됩니다.
 
-![Orchestration Saga 구조](../blob/main/docs/orchestration-flow.svg)
+![Orchestration Saga 구조](../raw/main/docs/orchestration-flow.svg)
